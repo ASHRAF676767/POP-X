@@ -26,6 +26,3 @@ npm run dev
 npm run build
 ```
 
-## Deploy on Vercel
-
-Push to GitHub, then import repository in [Vercel](https://vercel.com). No extra config needed — Vite builds are auto-detected.
